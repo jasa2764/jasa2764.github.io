@@ -441,7 +441,7 @@ AD_PROJECTS = [
   ["Literature review", "GPCR signalling", "Therapeutic strategies"]),
 ]
 OMICS_PROJECTS = [
- ("Westernized diets exacerbate tumorigenesis by upregulating H₂S-producing bacteria", "Co-first author", "Manuscript in preparation",
+ ("Diet and the gut microbiome in ATF6-driven colon cancer", "Co-author", "Manuscript in preparation · Submission planned for 2027",
   ["Reference-based metagenomic profiling", "Assembly-based metagenomics", "Sulfur and fatty-acid metabolism analysis", "16S rRNA amplicon analysis", "Protein structure analysis", "Variant analysis", "Metabolomics", "Metabolic modelling", "HPC", "Snakemake", "Nextflow"]),
  ("Host-specific divergence in motility and sulfur metabolism across 2,000 Desulfovibrio genomes", "First author", "Manuscript in preparation",
   ["Curation of public MAGs and isolate genomes", "Hybrid assembly", "Reference database expansion", "Interactive analysis tool", "Sulfur-metabolism, toxin and flagellar genes", "Gene and pathway analysis", "Protein structure analysis", "Genome-scale metabolic modelling", "Machine-learning models", "Pipeline development", "HPC and GPU computing", "Snakemake", "Nextflow"]),

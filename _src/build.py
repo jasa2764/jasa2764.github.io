@@ -357,7 +357,7 @@ def rcard(t, when, status, summary, methods, links=()):
     big = " rc1" if any(l == "Project page" for l, _ in links) else ""
     return f'<article class="card rc{big}"><p class="eyebrow">{E(when)} · {E(status)}</p><h3>{E(t)}</h3><p>{E(summary)}</p><div class="leaves" style="margin:10px 0 0;padding:0;border:0">{"".join(f"<span>{E(x)}</span>" for x in methods)}</div>{f"""<div class="chips" style="margin-top:12px;align-items:center">{lk}</div>""" if lk else ""}</article>'
 _indep = "".join(rcard(*r) for r in RESEARCH_INDEP)
-_tum = "".join(rcard(t, role, st, "", ms) for t, role, st, ms in OMICS_PROJECTS)
+_tum = "".join(rcard(t, role, st, "", ms, [("Project overview", "atf6-microbiome.html")] if "ATF6-driven" in t else []) for t, role, st, ms in OMICS_PROJECTS)
 _tm = "".join(f'<div class="card"><h3 style="font-size:17px">{E(t)}</h3><p style="margin:8px 0 0;font-size:14.5px">{E(d)}</p></div>' for t, d in TUM_METHODS)
 _early = "".join(rcard(t, when, "", s, ms, lk).replace(" · </p>", "</p>") for t, when, s, ms, lk in RESEARCH_EARLIER)
 page("research.html", "Research", f"""<section><p class="eyebrow">Research</p><h1>Research</h1><p class="lede">My research so far: independent projects in spatial transcriptomics, multi-omics research at the Technical University of Munich, and the research I did during my studies.</p>
@@ -437,7 +437,7 @@ def _ri(t, sub, href): return f'<a class="ri" href="{href}"><b>{E(t)}</b><small>
 _ad0 = RESEARCH_INDEP[0]
 _ri1 = f'<a class="ri ri1" href="alzheimers-project.html"><small>{E(_ad0[1])} · {E(_ad0[2])}</small><b>{E(_ad0[0])}</b><span>{E(_ad0[3])}</span><span class="btn">Open the project →</span></a>'
 _tabs = [("spatial_AD", _ri1), ("Independent projects", "".join(_ri(t, f"{w} · {st}", "research.html#independent") for t, w, st, *_ in RESEARCH_INDEP[1:])),
-         ("Research at TUM", "".join(_ri(t, f"{role} · {st}", "research.html#tum") for t, role, st, _ in OMICS_PROJECTS)),
+         ("Research at TUM", "".join(_ri(t, f"{role} · {st}", "atf6-microbiome.html" if "ATF6-driven" in t else "research.html#tum") for t, role, st, _ in OMICS_PROJECTS)),
          ("Research during my studies", "".join(_ri(t, w, "research.html#studies") for t, w, *_ in RESEARCH_EARLIER))]
 _RI = 'class="ri'
 _tabbtn = "".join(f'<button type="button" role="tab" class="tabb" aria-selected="{"true" if i == 0 else "false"}" data-t="{i}">{E(n)} <small>{h.count(_RI)}</small></button>' for i, (n, h) in enumerate(_tabs))
