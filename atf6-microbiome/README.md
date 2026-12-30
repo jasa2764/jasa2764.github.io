@@ -6,7 +6,7 @@
 
 ## Graphical abstract
 
-[![Graphical abstract](./graphical-abstract.svg)](./graphical-abstract.svg)
+[![ATF6 mouse study. Five representative long-chain fatty acid pathways show positive associations with refined diets in both MaAsLin 3 models. Panel g compares sulphur metabolism genes.](./graphical-abstract.svg)](./graphical-abstract.svg)
 
 ## Abstract
 
