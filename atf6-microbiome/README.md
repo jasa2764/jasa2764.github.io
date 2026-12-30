@@ -10,13 +10,13 @@
 
 ## Abstract
 
-Mice expressing a single copy of an active ATF6 transgene in the intestinal epithelium (tg/wt) remain tumour-free on standard chow. We asked whether refined diets promote colon tumour formation in these mice and which gut microbes respond to the change in diet.
+Mice carrying one copy of an active ATF6 transgene in the intestinal epithelium (tg/wt) remained tumour-free on crude diets. We asked whether refined diets altered colon tumour formation and the composition of the gut microbiome.
 
-Colon tumours arose in tg/wt mice fed high-fat or low-fat refined diets, including a low-fat diet supplemented with fermentable fibre. Germ-free mice of the same genotype remained tumour-free on the high-fat and low-fat diets. Shotgun metagenomics showed lower microbial diversity on refined diets than on chow. Across genotypes, diet explained more variation in microbial composition than either genotype or tumour status.
+Colon tumours developed in tg/wt mice on refined diets. Germ-free tg/wt mice remained tumour-free on the refined diets tested in that group. Shotgun metagenomics showed lower microbial diversity on refined diets. Diet explained more variation in community composition than genotype or tumour status.
 
-Two *Desulfovibrio* species showed opposing responses. *D.* sp910575755 was the most abundant sulphate reducer among those compared on refined diets, whereas *D.* sp009773975 was more abundant on crude diets. The updated DesulfoBase phylogeny placed *D.* sp910575755 closest to *D. porci*. Both species shared the same gene order within the *dsrAB* and *dsrMKJOP* clusters, but *D.* sp910575755 accounted for much of the enrichment of sulphate reduction genes on refined diets.
+Two *Desulfovibrio* species responded in opposite directions. *D.* sp910575755 was the most abundant sulphate reducer among those compared on refined diets, whereas *D.* sp009773975 was more abundant on crude diets. In the DesulfoBase phylogeny, the closest named relative of *D.* sp910575755 was *D. porci*.
 
-The two species thus shared a core set of sulphate reduction genes but responded differently to diet. Their contrasting responses point to a shift in the microbial capacity for sulphide production in tumour-prone mice.
+Both species shared the same gene order within the *dsrAB* and *dsrMKJOP* clusters. Their other sulphur-related genes differed. We detected *dmdA* only in *D.* sp910575755 and *dmdC* and *dmsA* only in *D.* sp009773975 in this comparison. On refined diets, *D.* sp910575755 accounted for much of the enrichment of sulphate-reduction genes. These gene profiles suggest differences in how the two species process organic sulphur compounds. They do not establish how much sulphide either species produced.
 
 ## My contribution
 
