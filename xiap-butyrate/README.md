@@ -4,7 +4,7 @@
 
 ## Graphical abstract
 
-[![Butyrate increased significantly after supplementation in wild-type mice only. In XIAP-deficient mice, Desulfovibrio sp009773975 remained enriched and the reduction in inflammatory signalling was limited to the interferon pathway.](./graphical-abstract.svg)](./graphical-abstract.svg)
+[![Schematic comparison of wild-type and XIAP-deficient mice. Gut flagellar genes were enriched in XIAP deficiency. Desulfovibrio sp009773975 had the highest mean complete flagellin gene count among species compared. Ileal butyrate rose significantly only in wild-type mice after supplementation.](./graphical-abstract.svg)](./graphical-abstract.svg)
 
 ## Abstract
 
