@@ -4,7 +4,7 @@
 
 ## Graphical abstract
 
-[![Schematic comparison of wild-type and XIAP-deficient mice. Gut flagellar genes were enriched in XIAP deficiency. Desulfovibrio sp009773975 had the highest mean complete flagellin gene count among species compared. Paired bars show a significant increase in ileal butyrate only in wild-type mice. The heatmap shows reduced interferon signalling in both groups and reduced TNF and IL-6 signalling only in wild-type mice.](https://raw.githubusercontent.com/jasa2764/jasa2764.github.io/6784cde1b6d8841bde8a55ec8935de3a2f0e0ffc/xiap-butyrate/graphical-abstract.svg)](https://raw.githubusercontent.com/jasa2764/jasa2764.github.io/6784cde1b6d8841bde8a55ec8935de3a2f0e0ffc/xiap-butyrate/graphical-abstract.svg)
+[![Schematic comparison of wild-type and XIAP-deficient mice. Gut flagellar genes were enriched in XIAP deficiency. Desulfovibrio sp009773975 had the highest mean complete flagellin gene count among species compared. Paired bars show a significant increase in ileal butyrate only in wild-type mice. The heatmap shows reduced interferon signalling in both groups and reduced TNF and IL-6 signalling only in wild-type mice.](./graphical-abstract.png)](./graphical-abstract.png)
 
 ## Abstract
 
