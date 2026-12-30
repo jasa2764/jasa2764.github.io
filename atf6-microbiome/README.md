@@ -12,7 +12,7 @@
 
 Mice carrying one copy of an active ATF6 transgene in the intestinal epithelium (tg/wt) remained tumour-free on crude diets. We asked whether refined diets altered colon tumour formation and the composition of the gut microbiome.
 
-Colon tumours developed in tg/wt mice on refined diets. Germ-free tg/wt mice remained tumour-free on the refined diets tested in that group. Shotgun metagenomics showed lower microbial diversity on refined diets. Diet explained more variation in community composition than genotype or tumour status.
+Colon tumours developed in tg/wt mice on refined diets. Germ-free tg/wt mice remained tumour-free on the refined diets tested in that group. Shotgun metagenomics showed lower microbial diversity on refined diets. Diet explained more variation in community composition than genotype or tumour status. MaAsLin 3 identified a higher abundance of microbial pathways for long-chain fatty acid biosynthesis and elongation on refined diets, even after adjustment for tumour status.
 
 Two *Desulfovibrio* species responded in opposite directions. *D.* sp910575755 was the most abundant sulphate reducer among those compared on refined diets, whereas *D.* sp009773975 was more abundant on crude diets. In the DesulfoBase phylogeny, the closest named relative of *D.* sp910575755 was *D. porci*.
 
