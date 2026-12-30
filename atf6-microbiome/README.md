@@ -6,7 +6,7 @@
 
 ## Graphical abstract
 
-[![ATF6 mouse study. Paired bars illustrate higher abundance of five representative long-chain fatty acid pathways on refined diets compared with crude diets. Panel g compares sulphur metabolism genes.](./graphical-abstract.svg)](./graphical-abstract.svg)
+[![Schematic of ATF6 tg/wt mice fed crude or refined diets from weeks 4 to 10. Refined diets were associated with colon tumours, lower microbial diversity and greater abundance of long-chain fatty acid pathways. Desulfovibrio sp910575755 was enriched on refined diets and sp009773975 on crude diets. The tree and gene matrix compare their relatedness and sulphur metabolism genes.](./graphical-abstract.png)](./graphical-abstract.png)
 
 ## Abstract
 
