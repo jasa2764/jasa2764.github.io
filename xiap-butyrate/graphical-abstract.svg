@@ -9,7 +9,7 @@
 <text x="655" y="53" fill="#172b33" font-size="31" font-weight="700" text-anchor="start">Shotgun metagenomics</text>
 <rect x="1166" y="9" width="625" height="400" rx="14" fill="url(#paper)" stroke="#90aac3" stroke-width="2"/>
 <text x="1187" y="53" fill="#365875" font-size="34" font-weight="700" text-anchor="start">c</text>
-<text x="1230" y="53" fill="#172b33" font-size="31" font-weight="700" text-anchor="start">Community flagellin genes</text>
+<text x="1230" y="53" fill="#172b33" font-size="31" font-weight="700" text-anchor="start">Top flagellin gene contributors</text>
 <path d="M564 200h10v-7l12 12-12 12v-7h-10Z" fill="#8394a2" stroke="none" stroke-width="0"/>
 <path d="M1139 200h10v-7l12 12-12 12v-7h-10Z" fill="#8394a2" stroke="none" stroke-width="0"/>
 <g transform="translate(36 91) scale(.79)"><g id="mouse" transform="scale(1)" >
@@ -60,7 +60,8 @@
 <rect x="1195" y="202" width="390" height="23" rx="0" fill="#7995ab" stroke="none" stroke-width="2"/>
 <text x="1194" y="268" fill="#b84c22" font-size="26" font-weight="700" text-anchor="start"><tspan font-style="italic">Desulfovibrio</tspan> sp009773975</text>
 <rect x="1195" y="282" width="271" height="23" rx="0" fill="#d57435" stroke="none" stroke-width="2"/>
-<text x="1479" y="375" fill="#415a69" font-size="24" font-weight="400" text-anchor="middle">Leading contributors to flagellin gene abundance</text>
+<text x="1479" y="350" fill="#415a69" font-size="24" font-weight="400" text-anchor="middle"><tspan font-style="italic">D.</tspan> sp009773975 remained enriched in</text>
+<text x="1479" y="382" fill="#415a69" font-size="24" font-weight="400" text-anchor="middle">XIAP-deficient mice after supplementation.</text>
 <rect x="9" y="430" width="654" height="417" rx="14" fill="url(#paper)" stroke="#90aac3" stroke-width="2"/>
 <text x="30" y="474" fill="#365875" font-size="34" font-weight="700" text-anchor="start">d</text>
 <text x="73" y="474" fill="#172b33" font-size="31" font-weight="700" text-anchor="start">DesulfoBase phylogeny</text>
@@ -509,40 +510,47 @@
 <text x="1511" y="805" fill="#b84c22" font-size="30" font-weight="700" text-anchor="middle">Hydrogen sulphide</text>
 <rect x="9" y="868" width="823" height="365" rx="14" fill="url(#paper)" stroke="#90aac3" stroke-width="2"/>
 <text x="30" y="912" fill="#365875" font-size="34" font-weight="700" text-anchor="start">g</text>
-<text x="73" y="912" fill="#172b33" font-size="31" font-weight="700" text-anchor="start">Response to butyrate supplementation</text>
+<text x="73" y="912" fill="#172b33" font-size="31" font-weight="700" text-anchor="start">Ileal butyrate</text>
 <rect x="866" y="868" width="925" height="365" rx="14" fill="url(#paper)" stroke="#90aac3" stroke-width="2"/>
 <text x="887" y="912" fill="#365875" font-size="34" font-weight="700" text-anchor="start">h</text>
 <text x="930" y="912" fill="#172b33" font-size="31" font-weight="700" text-anchor="start">Ileal inflammatory signalling</text>
 <path d="M839 1035h10v-7l12 12-12 12v-7h-10Z" fill="#8394a2" stroke="none" stroke-width="0"/>
-<text x="38" y="1018" fill="#24759f" font-size="28" font-weight="700" text-anchor="start">Wild type</text>
-<text x="329" y="1018" fill="#172b33" font-size="29" font-weight="400" text-anchor="start">Significant increase</text>
-<path d="M291 1018v-25m-9 10 9-10 9 10" fill="none" stroke="#24759f" stroke-width="4"/>
-<text x="38" y="1085" fill="#b84c22" font-size="28" font-weight="700" text-anchor="start">XIAP-deficient</text>
-<text x="329" y="1085" fill="#172b33" font-size="29" font-weight="400" text-anchor="start">No significant increase</text>
-<path d="M281 1075 L301 1075" fill="none" stroke="#b84c22" stroke-width="4"/>
-<text x="38" y="966" fill="#415a69" font-size="25" font-weight="600" text-anchor="start">Mouse genotype</text>
-<text x="281" y="966" fill="#415a69" font-size="25" font-weight="600" text-anchor="start">Ileal butyrate</text>
-<path d="M37 981 L805 981" fill="none" stroke="#b6c9d9" stroke-width="2"/>
-<path d="M37 1112 L805 1112" fill="none" stroke="#b6c9d9" stroke-width="2"/>
-<text x="37" y="1156" fill="#172b33" font-size="27" font-weight="400" text-anchor="start">Microbial gene profiles shifted, but <tspan font-style="italic">D.</tspan> sp009773975</text>
-<text x="37" y="1199" fill="#172b33" font-size="27" font-weight="400" text-anchor="start">remained enriched in XIAP-deficient mice.</text>
-<text x="1240" y="985" fill="#172b33" font-size="27" font-weight="600" text-anchor="middle">TNF</text>
-<text x="1440" y="985" fill="#172b33" font-size="27" font-weight="600" text-anchor="middle">IL-6</text>
-<text x="1660" y="985" fill="#172b33" font-size="27" font-weight="600" text-anchor="middle">Interferon</text>
-<path d="M898 1003 L1760 1003" fill="none" stroke="#b6c9d9" stroke-width="2"/>
-<path d="M898 1076 L1760 1076" fill="none" stroke="#b6c9d9" stroke-width="2"/>
-<path d="M898 1150 L1760 1150" fill="none" stroke="#b6c9d9" stroke-width="2"/>
-<text x="896" y="1049" fill="#24759f" font-size="28" font-weight="700" text-anchor="start">Wild type</text>
-<path d="M1240 1021v35m-10 -12 10 12 10-12" fill="none" stroke="#24759f" stroke-width="5"/>
-<path d="M1440 1021v35m-10 -12 10 12 10-12" fill="none" stroke="#24759f" stroke-width="5"/>
-<path d="M1660 1021v35m-10 -12 10 12 10-12" fill="none" stroke="#24759f" stroke-width="5"/>
-<text x="896" y="1121" fill="#b84c22" font-size="28" font-weight="700" text-anchor="start">XIAP-deficient</text>
-<path d="M1229 1111 L1251 1111" fill="none" stroke="#415a69" stroke-width="3"/>
-<path d="M1429 1111 L1451 1111" fill="none" stroke="#415a69" stroke-width="3"/>
-<path d="M1660 1093v35m-10 -12 10 12 10-12" fill="none" stroke="#b84c22" stroke-width="5"/>
-<path d="M923 1173v26m-8 -9 8 9 8-9" fill="none" stroke="#415a69" stroke-width="3"/>
-<text x="945" y="1196" fill="#415a69" font-size="24" font-weight="400" text-anchor="start">Reduced after supplementation</text>
-<path d="M1340 1187 L1362 1187" fill="none" stroke="#415a69" stroke-width="3"/>
-<text x="1377" y="1196" fill="#415a69" font-size="24" font-weight="400" text-anchor="start">No significant reduction</text>
-<text x="900" y="1278" fill="#415a69" font-size="23" font-weight="400" text-anchor="middle">Plots are schematic. Bar heights illustrate relative patterns, not measured values. The tree is adapted from DesulfoBase (GTDB R226).</text>
+<rect x="392" y="891" width="22" height="22" rx="0" fill="white" stroke="#415a69" stroke-width="2"/>
+<text x="424" y="911" fill="#415a69" font-size="24" font-weight="400" text-anchor="start">Control</text>
+<rect x="538" y="891" width="22" height="22" rx="0" fill="#415a69" stroke="none" stroke-width="2"/>
+<text x="570" y="911" fill="#415a69" font-size="24" font-weight="400" text-anchor="start">Supplemented</text>
+<path d="M88 962V1167H785" fill="none" stroke="#172b33" stroke-width="2.5"/>
+<text transform="translate(60 1060) rotate(-90)" fill="#415a69" font-size="24" text-anchor="middle">Relative to control</text>
+<rect x="172" y="1086" width="77" height="80" rx="0" fill="white" stroke="#24759f" stroke-width="2"/>
+<rect x="271" y="1007" width="77" height="159" rx="0" fill="#24759f" stroke="#24759f" stroke-width="2"/>
+<path d="M210 996v-9h100v9" fill="none" stroke="#172b33" stroke-width="2"/>
+<text x="260" y="975" fill="#415a69" font-size="23" font-weight="500" text-anchor="middle">Significant rise</text>
+<text x="260" y="1207" fill="#24759f" font-size="27" font-weight="700" text-anchor="middle">Wild type</text>
+<rect x="516" y="1086" width="77" height="80" rx="0" fill="white" stroke="#b84c22" stroke-width="2"/>
+<rect x="615" y="1086" width="77" height="80" rx="0" fill="#b84c22" stroke="#b84c22" stroke-width="2"/>
+<path d="M554 1075v-9h100v9" fill="none" stroke="#172b33" stroke-width="2"/>
+<text x="604" y="1054" fill="#415a69" font-size="23" font-weight="500" text-anchor="middle">No significant rise</text>
+<text x="604" y="1207" fill="#b84c22" font-size="27" font-weight="700" text-anchor="middle">XIAP-deficient</text>
+<text x="896" y="1029" fill="#24759f" font-size="27" font-weight="700" text-anchor="start">Wild type</text>
+<text x="1228" y="964" fill="#172b33" font-size="25" font-weight="600" text-anchor="middle">TNF</text>
+<rect x="1125" y="982" width="206" height="76" rx="3" fill="#296d84" stroke="none" stroke-width="2"/>
+<path d="M1228 1000v39m-13 -14 13 14 13-14" fill="none" stroke="white" stroke-width="5"/>
+<text x="1442" y="964" fill="#172b33" font-size="25" font-weight="600" text-anchor="middle">IL-6</text>
+<rect x="1339" y="982" width="206" height="76" rx="3" fill="#296d84" stroke="none" stroke-width="2"/>
+<path d="M1442 1000v39m-13 -14 13 14 13-14" fill="none" stroke="white" stroke-width="5"/>
+<text x="1656" y="964" fill="#172b33" font-size="25" font-weight="600" text-anchor="middle">Interferon</text>
+<rect x="1553" y="982" width="206" height="76" rx="3" fill="#296d84" stroke="none" stroke-width="2"/>
+<path d="M1656 1000v39m-13 -14 13 14 13-14" fill="none" stroke="white" stroke-width="5"/>
+<text x="896" y="1113" fill="#b84c22" font-size="27" font-weight="700" text-anchor="start">XIAP-deficient</text>
+<rect x="1125" y="1066" width="206" height="76" rx="3" fill="#e0e8ee" stroke="none" stroke-width="2"/>
+<path d="M1215 1104 L1241 1104" fill="none" stroke="#415a69" stroke-width="4"/>
+<rect x="1339" y="1066" width="206" height="76" rx="3" fill="#e0e8ee" stroke="none" stroke-width="2"/>
+<path d="M1429 1104 L1455 1104" fill="none" stroke="#415a69" stroke-width="4"/>
+<rect x="1553" y="1066" width="206" height="76" rx="3" fill="#296d84" stroke="none" stroke-width="2"/>
+<path d="M1656 1084v39m-13 -14 13 14 13-14" fill="none" stroke="white" stroke-width="5"/>
+<rect x="1049" y="1175" width="22" height="22" rx="2" fill="#296d84" stroke="none" stroke-width="2"/>
+<text x="1083" y="1195" fill="#415a69" font-size="24" font-weight="400" text-anchor="start">Reduced</text>
+<rect x="1260" y="1175" width="22" height="22" rx="2" fill="#e0e8ee" stroke="#c4d0d9" stroke-width="2"/>
+<text x="1294" y="1195" fill="#415a69" font-size="24" font-weight="400" text-anchor="start">No significant reduction</text>
+<text x="900" y="1278" fill="#415a69" font-size="23" font-weight="400" text-anchor="middle">Schematic plots show group differences, not measured values. Phylogeny adapted from DesulfoBase (GTDB R226).</text>
 </g></svg>
