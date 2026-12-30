@@ -6,13 +6,13 @@
 
 ## Graphical abstract
 
-[![ATF6 mouse study. Five representative long-chain fatty acid pathways show positive associations with refined diets in both MaAsLin 3 models. Panel g compares sulphur metabolism genes.](./graphical-abstract.svg)](./graphical-abstract.svg)
+[![ATF6 mouse study. Paired bars illustrate higher abundance of five representative long-chain fatty acid pathways on refined diets compared with crude diets. Panel g compares sulphur metabolism genes.](./graphical-abstract.svg)](./graphical-abstract.svg)
 
 ## Abstract
 
 Mice carrying one copy of an active ATF6 transgene in the intestinal epithelium (tg/wt) remained tumour-free on crude diets. We asked whether refined diets altered colon tumour formation and the composition of the gut microbiome.
 
-Colon tumours developed in tg/wt mice on refined diets. Germ-free tg/wt mice remained tumour-free on the refined diets tested in that group. Shotgun metagenomics showed lower microbial diversity on refined diets. Diet explained more variation in community composition than genotype or tumour status. MaAsLin 3 identified a higher abundance of microbial pathways for long-chain fatty acid biosynthesis and elongation on refined diets, even after adjustment for tumour status.
+Colon tumours developed in tg/wt mice on refined diets. Germ-free tg/wt mice remained tumour-free on the refined diets tested in that group. Shotgun metagenomics showed lower microbial diversity on refined diets. Diet explained more variation in community composition than genotype or tumour status. Microbial pathways for long-chain fatty acid biosynthesis and elongation were more abundant on refined diets, even after adjustment for tumour status.
 
 Two *Desulfovibrio* species responded in opposite directions. *D.* sp910575755 was the most abundant sulphate reducer among those compared on refined diets, whereas *D.* sp009773975 was more abundant on crude diets. In the DesulfoBase phylogeny, the closest named relative of *D.* sp910575755 was *D. porci*.
 
@@ -22,7 +22,7 @@ Both species shared the same gene order within the *dsrAB* and *dsrMKJOP* cluste
 
 I analysed mouse gut metagenomes in R, comparing microbial diversity, species abundance and sulphur metabolism across diets, genotypes and tumour status.
 
-**Methods** · Shannon diversity, Bray–Curtis dissimilarity, PERMANOVA and differential abundance analysis with MaAsLin 3.
+**Methods** · Shannon diversity, Bray–Curtis dissimilarity, PERMANOVA and differential abundance analysis.
 
 **Research team** · Collaborative research at the Technical University of Munich with the groups of Melanie Schirmer and Dirk Haller.
 
