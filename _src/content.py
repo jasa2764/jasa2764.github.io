@@ -1,8 +1,8 @@
 """All site content lives here. build.py checks every note reference against the PDF."""
 
-REPO_CN = "https://github.com/jagadrupa/Computational_neuroscience"
-REPO_NI = "https://github.com/jagadrupa/neuroimaging"
-REPO_AD = "https://github.com/jagadrupa/Spatial_Alzheimers_AI_project"
+REPO_CN = "https://github.com/jasa2764/Computational_neuroscience"
+REPO_NI = "https://github.com/jasa2764/neuroimaging"
+REPO_AD = "https://github.com/jasa2764/Spatial_Alzheimers_AI_project"
 
 SCALES = [
     ("molecules", "Molecules", "Channels, gates, transmitters, receptors",
@@ -864,7 +864,7 @@ AD_QUESTIONS = [
 
 # ---- home and research pages
 EMAIL = "jagadrupa.sahoo@gmail.com"
-REPO = "https://github.com/jagadrupa/"
+REPO = "https://github.com/jasa2764/"
 PATH_STEPS = [("Biotechnology", "BSc (Hons), Amity University", "2018 to 2021", "brain", "Gold Medallist · CGPA 9.51 / 10"),
               ("Bioinformatics", "MSc, University of Manchester", "2021 to 2022", "molecules", "Distinction"),
               ("Multi-omics research", "Technical University of Munich", "2023 to 2026", "networks", "Three manuscripts in preparation"),

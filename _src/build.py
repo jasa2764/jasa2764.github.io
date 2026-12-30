@@ -73,7 +73,7 @@ def page(path, title, body, active="", desc="Skills, certificates and neuroscien
 <title>{E(title)}</title><meta name="description" content="{E(desc)}"><meta name="author" content="Jagadrupa Sahoo">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 18h8l3-10 5 18 3-8h9' fill='none' stroke='%230f6e6e' stroke-width='3'/%3E%3C/svg%3E"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{rel}assets/style.css"></head><body>
-<header class="top"><div class="wrap"><a class="brand" href="{rel}index.html">Jagadrupa Sahoo</a><nav>{nav}<a href="https://github.com/jagadrupa">GitHub ↗</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="{rel}index.html">Jagadrupa Sahoo</a><nav>{nav}<a href="https://github.com/jasa2764">GitHub ↗</a></nav></div></header>
 <main class="wrap">{body}</main>
 <footer><div class="wrap">Notes and research are my own. Course names and certificates belong to their institutions; lecture slides and assessment answers are not reproduced here. Site and interactive simulations were built with AI assistance. Simulations use illustrative parameters and synthetic data.</div></footer>
 <script src="{rel}assets/demos.js"></script></body></html>'''
@@ -449,7 +449,7 @@ for i_, (area, col, src, groups_) in enumerate(CAN_DO):
 _tabjs = "<script>(function(){var b=document.querySelectorAll('.tabb'),p=document.querySelectorAll('.tabp');b.forEach(function(x){x.addEventListener('click',function(){b.forEach(function(y){y.setAttribute('aria-selected',y===x)});p.forEach(function(q){q.hidden=q.dataset.t!==x.dataset.t})})})})();</script><noscript><style>.tabp[hidden]{display:grid!important}</style></noscript>"
 page("index.html", "Jagadrupa Sahoo", f"""<section class="hero"><img class="me" src="assets/jagadrupa-sahoo.jpg" alt="Jagadrupa Sahoo" width="150" height="150"><div><h1>Jagadrupa Sahoo</h1>
 <p class="lede">I am a bioinformatician working towards neuroscience and computational neuroscience. I study how the cells of the human cortex are reorganised in Alzheimer's disease, and I am interested in how molecular change becomes a change in what neural circuits do.</p>
-<div class="chips" style="margin-top:16px"><a class="chip big" href="mailto:{EMAIL}">{EMAIL}</a><a class="chip big" href="https://github.com/jagadrupa">GitHub ↗</a><a class="chip big course" href="research.html">Research</a><a class="chip big course" href="skills.html">Skills and certificates</a></div></div></section>
+<div class="chips" style="margin-top:16px"><a class="chip big" href="mailto:{EMAIL}">{EMAIL}</a><a class="chip big" href="https://github.com/jasa2764">GitHub ↗</a><a class="chip big course" href="research.html">Research</a><a class="chip big course" href="skills.html">Skills and certificates</a></div></div></section>
 <section><h2>Why neuroscience and computational neuroscience</h2><div class="intro3">{_why}</div>
 <h3 class="mlh">Education and research</h3><div class="ppath">{_path}</div>
 <h3 class="mlh">My path in neuroscience</h3><div class="ppath">{_npath}</div></section>
